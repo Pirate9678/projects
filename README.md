@@ -1,0 +1,22 @@
+# Python Mini Projects
+
+Small command-line games written in plain Python 3 — no third-party
+dependencies, just the standard library.
+
+## Projects
+
+- `dicesimulator.py` — dice roller: press Enter to roll a six-sided
+  die, or type `q` to quit.
+- `tictactoe.py` — two-player Tic Tac Toe on a 3x3 board; players
+  take turns entering a row and column (0, 1 or 2).
+
+## How to run
+
+```bash
+git clone https://github.com/Pirate9678/projects.git
+cd projects
+python3 dicesimulator.py   # or: python3 tictactoe.py
+```
+
+Both games run entirely in the terminal and prompt for input as they
+go.
