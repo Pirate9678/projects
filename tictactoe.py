@@ -1,6 +1,12 @@
-# Tic Tac Toe Game in Python
+"""Two-player tic-tac-toe game played in the terminal.
+
+Players take turns entering a row and column (0-2); X moves first.
+The game ends when a player completes a row, column or diagonal,
+or when the board fills up for a draw.
+"""
 
 def print_board(board):
+    """Print the 3x3 board with rows separated by divider lines."""
     print("\n")
     for row in board:
         print(" | ".join(row))
@@ -8,6 +14,7 @@ def print_board(board):
     print("\n")
 
 def check_winner(board, player):
+    """Return True if `player` has a complete row, column or diagonal."""
     # Check rows
     for row in board:
         if all([cell == player for cell in row]):
@@ -27,6 +34,7 @@ def check_winner(board, player):
     return False
 
 def is_full(board):
+    """Return True when every cell on the board is taken."""
     return all([cell != " " for row in board for cell in row])
 
 def tic_tac_toe():
