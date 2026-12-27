@@ -20,3 +20,9 @@ python3 dicesimulator.py   # or: python3 tictactoe.py
 
 Both games run entirely in the terminal and prompt for input as they
 go.
+
+## Requirements
+
+- Python 3 (any recent version); no packages to install.
+- On Windows, use `python` instead of `python3` if `python3` is not
+  recognised.
