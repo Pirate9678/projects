@@ -38,6 +38,7 @@ def is_full(board):
     return all([cell != " " for row in board for cell in row])
 
 def tic_tac_toe():
+    """Run one two-player game until a win or a draw."""
     board = [[" " for _ in range(3)] for _ in range(3)]
     players = ["X", "O"]
     turn = 0
