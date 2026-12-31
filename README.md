@@ -21,6 +21,15 @@ python3 dicesimulator.py   # or: python3 tictactoe.py
 Both games run entirely in the terminal and prompt for input as they
 go.
 
+## Tests
+
+```bash
+pytest -q
+```
+
+The tests cover the dice roll range and tic-tac-toe win/draw
+detection.
+
 ## Requirements
 
 - Python 3 (any recent version); no packages to install.
