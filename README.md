@@ -21,6 +21,16 @@ python3 dicesimulator.py   # or: python3 tictactoe.py
 Both games run entirely in the terminal and prompt for input as they
 go.
 
+## Example session
+
+```text
+$ python3 dicesimulator.py
+Press Enter to roll the dice or type 'q' to quit:
+You rolled: 4
+Press Enter to roll the dice or type 'q' to quit: q
+Thanks for playing! Goodbye
+```
+
 ## Tests
 
 ```bash
